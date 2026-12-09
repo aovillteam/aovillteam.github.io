@@ -211,7 +211,7 @@ html[lang=vi] [data-l=en],html[lang=en] [data-l=vi]{display:none!important}
   function set(l){h.lang=l;document.title=TT[l];for(var i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].dataset.set===l);try{localStorage.setItem('tvn-lang',l)}catch(e){}}
   for(var i=0;i<b.length;i++)b[i].onclick=function(){set(this.dataset.set)};
   var s;try{s=localStorage.getItem('tvn-lang')}catch(e){}
-  set(s||((navigator.language||'').slice(0,2)==='vi'?'vi':(navigator.language?'en':'vi')));
+  set(s||((navigator.language||'').slice(0,2).toLowerCase()==='en'?'en':'vi'));
 })();
 </script>
 </body>
