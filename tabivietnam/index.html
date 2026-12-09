@@ -78,6 +78,8 @@ html[lang=vi] [data-l=en],html[lang=en] [data-l=vi]{display:none!important}
  .phone img{max-width:250px}
 }
 </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QXTJ6XS7RD"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QXTJ6XS7RD');</script>
 </head>
 <body>
 <div class="wrap">
@@ -209,7 +211,8 @@ html[lang=vi] [data-l=en],html[lang=en] [data-l=vi]{display:none!important}
   var h=document.documentElement,b=document.querySelectorAll('.lang button');
   var TT={vi:'Tabi Du Ký: Việt Nam — đi khắp 34 tỉnh thành cùng Rồng Con',en:'Tabi Quest: Vietnam — explore 34 provinces with Little Dragon'};
   function set(l){h.lang=l;document.title=TT[l];for(var i=0;i<b.length;i++)b[i].setAttribute('aria-pressed',b[i].dataset.set===l);try{localStorage.setItem('tvn-lang',l)}catch(e){}}
-  for(var i=0;i<b.length;i++)b[i].onclick=function(){set(this.dataset.set)};
+  for(var i=0;i<b.length;i++)b[i].onclick=function(){set(this.dataset.set);if(window.gtag)gtag('event','lang_switch',{lang:this.dataset.set})};
+  var L=document.querySelectorAll('a.btn');for(var j=0;j<L.length;j++)L[j].addEventListener('click',function(){if(window.gtag)gtag('event','store_click',{store:'app_store',game:'tabi_vietnam'})});
   var s;try{s=localStorage.getItem('tvn-lang')}catch(e){}
   set(s||((navigator.language||'').slice(0,2).toLowerCase()==='en'?'en':'vi'));
 })();
