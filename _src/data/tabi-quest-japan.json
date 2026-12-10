@@ -1,0 +1,68 @@
+{
+ "slug": "tabi-quest-japan",
+ "cat": "games",
+ "lang": "ja",
+ "ios": {
+  "url": "https://apps.apple.com/jp/app/id6842988420",
+  "title": "日本たびクエスト",
+  "description": "「日本たびクエスト」は、こいぬのモチといっしょに日本の47都道府県をあるいて旅する、子ども向けのロールプレイングゲームです。\n\n■ あそびかた\n・ちずをタップして、北海道から沖縄まで日本じゅうをぼうけん。ゆびでドラッグしてちずを動かしたり、2本のゆびでズームしたりできます\n・町につくと、その都道府県の地形・気候・名所・特産品のおはなしが聞けます（イラストと本物の写真、読み上げつき）\n・町の人のあいさつは、来るたびにかわります。大阪の「まいど！」、沖縄の「めんそーれ！」など、ご当地のことばであいさつしてくれる町も\n・名物をうばったモンスター「ゴチャモン」とクイズでしょうぶ！ まちがえても答えと解説が出るので、しぜんにおぼえられます。ほめことばや解説も声で読み上げます\n・こまったときは、モチのヒントでまちがいの答えを1つけしてくれます\n・47の名物をとりもどして、たびスタンプと地方メダルをあつめよう。さいごは富士山で大ボスと対決！\n\n■ たのしい要素\n・すべての漢字にふりがな（オン／オフ切りかえ）\n・れんぞく正解や「まちがいなし」で勝つと、ボーナスコインがもらえます\n・町のお店で、ごちそう・ご当地のおみやげ（47種類）・きせかえ・旅の道具が買えます。手がきイラストのアイコンで、ふくはためしに着てみられます\n・なかま（ピコ・タマ・ポン・コン・シカまる）がモチといっしょについてきて、たたかいでおうえん。それぞれ特技があります\n・温泉めぐり、きねんしゃしんアルバム、町の人のたのみごと\n\n■ 保護者の方へ\n・広告なし、アカウント登録なし、個人情報の収集なし（匿名の利用統計のみ）。オフラインで遊べます\n・コインはゲームの中で手に入ります。追加のコイン（アプリ内課金）は、保護者向けの確認（かけ算の問題）のあとに表示されます\n・小学校の社会（都道府県・日本の地理）の学習にもおすすめです",
+  "genre": "Games",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/2b/ee/402bee64-81a6-4b82-b5bc-3f2fb009bab2/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/01/f8/ba01f8fb-4447-79d6-8529-8d689e367806/iphone63-1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/0d/0e/080d0e30-95ac-61b7-dac9-b643ca2cac10/iphone63-2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/79/d4/8879d4e5-01ac-14e9-c4c1-acc2b5d3f3b4/iphone63-3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/7f/b1/9a7fb19e-a88d-7381-e123-67c9c8fd72ed/iphone63-4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/13/f1/3513f1df-f9da-c0cd-1970-43dec7058f85/iphone63-5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/ce/61/fece619f-0b70-dc6c-a93a-ffacbbaf58be/iphone63-6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/8c/cf/f58ccfde-3302-f2f7-023d-e8a8df96f276/iphone63-7.png/320x480bb.jpg"
+  ],
+  "rating": null,
+  "version": "1.0.3",
+  "updated": "2026-12-08T09:35:05Z",
+  "released": "2026-12-04T08:00:00Z",
+  "age": "9+",
+  "langs": [
+   "EN",
+   "JA"
+  ],
+  "size": 249687040
+ },
+ "name": "たびクエスト 日本",
+ "alt": "Tabi Quest: Japan",
+ "privacy": "/nippontabi/privacy.html",
+ "android": null,
+ "shots": [
+  {
+   "file": "img/shot-1.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-2.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-3.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-4.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-5.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-6.jpg",
+   "w": 414,
+   "h": 900
+  }
+ ],
+ "fetched": "2026-12-10"
+}

@@ -1,0 +1,65 @@
+{
+  "title": "JLPT N1 Drill – Luyện thi JLPT N1 và thi thử",
+  "description": "Luyện thi JLPT N1 với 186 câu hỏi tự biên soạn, bài nghe có âm thanh và đề thi thử có tính giờ, ước tính điểm. Miễn phí trên iPhone và Android.",
+  "card": "186 câu hỏi JLPT N1 tự biên soạn, có bài nghe và đề thi thử tính giờ.",
+  "tagline": "Luyện thi JLPT N1 cao cấp: đọc hiểu, ngữ pháp, từ vựng và nghe hiểu.",
+  "intro": "JLPT N1 Drill là ứng dụng luyện tập cho cấp độ cao nhất của kỳ thi năng lực tiếng Nhật JLPT. Ứng dụng bao gồm từ vựng, ngữ pháp, đọc hiểu và nghe hiểu theo định dạng đề thi, mỗi câu hỏi đều có giải thích bằng tiếng Anh. Kết thúc bằng một bài thi thử có tính giờ để biết mình đang ở đâu.",
+  "features": [
+    {
+      "h": "186 câu hỏi N1 tự biên soạn",
+      "p": "Luyện tập với 186 câu hỏi tự biên soạn, có dạng giống đề JLPT N1 thật."
+    },
+    {
+      "h": "Từ vựng và Kanji",
+      "p": "Luyện 92 câu về cách đọc Kanji, từ vựng theo ngữ cảnh, diễn đạt tương đương và cách dùng từ."
+    },
+    {
+      "h": "Ngữ pháp và xếp câu",
+      "p": "Làm 60 câu ngữ pháp, gồm dạng xếp câu có ô dấu sao (★), nơi bạn chạm để sắp các mảnh vào đúng thứ tự."
+    },
+    {
+      "h": "Đọc hiểu",
+      "p": "Đọc 14 câu hỏi qua 7 đoạn văn, từ đoạn ngắn đến đọc hiểu tổng hợp (A/B) và một bài nghị luận dài."
+    },
+    {
+      "h": "Nghe hiểu có giọng đọc và lời thoại",
+      "p": "Các đoạn hội thoại được thu âm với giọng nam, giọng nữ và người dẫn riêng, có thể chỉnh tốc độ và hiện lời thoại sau khi bạn trả lời."
+    },
+    {
+      "h": "Thi thử có tính giờ",
+      "p": "Làm bài thi thử có bấm giờ, nhận điểm ước tính trên thang 180 điểm và xem mức điểm tối thiểu của từng phần."
+    },
+    {
+      "h": "Ôn lại câu sai trước",
+      "p": "Chế độ ôn tập gom các câu bạn làm sai, ưu tiên những câu chưa gặp hoặc đã trả lời sai."
+    }
+  ],
+  "audience": "Người học tiếng Nhật trình độ cao đang ôn thi JLPT N1, muốn có tài liệu luyện tập tự biên soạn kèm giải thích bằng tiếng Anh.",
+  "faq": [
+    {
+      "q": "Ứng dụng N1 Drill có miễn phí không?",
+      "a": "Ứng dụng miễn phí có quảng cáo và có 1 bài thi thử mỗi ngày. Mua Premium một lần để xóa quảng cáo và mở khóa không giới hạn bài thi thử."
+    },
+    {
+      "q": "Ứng dụng có trên nền tảng nào?",
+      "a": "Có trên iPhone và iPad (App Store) và trên Android (Google Play)."
+    },
+    {
+      "q": "Ứng dụng có hoạt động offline không?",
+      "a": "Có. Ứng dụng dùng được offline, không cần tài khoản và tiến trình học được lưu ngay trên thiết bị của bạn."
+    },
+    {
+      "q": "Đây có phải đề thi thật các năm trước không?",
+      "a": "Không. Toàn bộ câu hỏi là tài liệu luyện tập do chúng tôi tự biên soạn, và ứng dụng không liên kết với Japan Foundation hay JEES."
+    }
+  ],
+  "keywords": [
+    "luyện thi JLPT N1",
+    "đề thi thử JLPT N1",
+    "ngữ pháp N1",
+    "từ vựng Kanji N1",
+    "nghe hiểu JLPT N1",
+    "app học tiếng Nhật N1",
+    "đọc hiểu N1"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "todofuken-train",
+ "cat": "kids-jp",
+ "lang": "ja",
+ "ios": {
+  "url": "https://apps.apple.com/jp/app/id6842790155",
+  "title": "都道府県トレイン – こどもの日本地図",
+  "description": "「都道府県トレイン」は、電車に乗って北海道から沖縄まで、47都道府県を北から南へめぐる小学生向けの社会・地理学習アプリです。小学5年生の社会（国土・気候・農業・水産業・工業）の内容に合わせて、ひとつずつ駅をクリアしながら学べます。\n\n■ 47の駅で学ぶ\n・各都道府県の位置、地形と気候、農業・水産業・名産、工業・伝統工芸・観光を、ページごとのイラストで紹介\n・「本物の写真を見る」で、絵と実際の風景をくらべられます\n・すべての文章にふりがなと読み上げ音声つき\n・駅ごとに5問のクイズ（県庁所在地も出題）\n\n■ ゲームで復習\n・まぜまぜクイズ：写真や地図を見て都道府県を当てよう\n・北からならべ：北→南のじゅんに並べる\n・ペアあわせ：名物と都道府県をむすぶ\n・シールちょうと自分だけの日本地図：クリアした県に色がつきます\n\n■ おうちの人も安心\n・広告なし、データ収集なし、オフラインで動作\n・きょうだいで使えるように、人ごとに進み具合を保存\n・保護者の暗証番号で、利用時間・1日の目標・お知らせを設定\n・アプリは無料です。保護者向けの画面にある「おうえん」は任意の寄付で、購入しても機能は増えません。\n\n写真：ウィキメディア・コモンズ（出典はアプリ内に記載）　音声：VOICEVOX",
+  "genre": "Education",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/7c/97/a07c9795-18f8-6d23-7680-56c17120604f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/fd/1f/97fd1f18-d2ab-4160-ed35-75a8dca68d52/iphone63-1-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/fc/18/29fc18b9-a7a7-035a-b33b-93ccbc9c725b/iphone63-2-lesson-kyoto.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/16/b9/6916b924-5f55-c7cf-d7be-7a8d6947ea3c/iphone63-4-lesson-photo.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/ec/2b/38ec2bb4-7eec-71e2-c03a-2d931fd62a1f/iphone63-3-lesson-map.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/90/6d/db906d77-fbcc-e063-a8cc-a583e4ed54ac/iphone63-7-album.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/d1/42/40d14279-a2c2-aeb8-61d1-80735ccb3c9f/iphone63-5-quiz.png/320x480bb.jpg"
+  ],
+  "rating": null,
+  "version": "1.0",
+  "updated": "2026-12-05T14:43:09Z",
+  "released": "2026-12-05T08:00:00Z",
+  "age": "4+",
+  "langs": [
+   "EN"
+  ],
+  "size": 104735744
+ },
+ "name": "都道府県トレイン – こどもの日本地図",
+ "privacy": "/todofuken/privacy.html",
+ "android": null,
+ "shots": [
+  {
+   "file": "img/shot-1.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-2.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-3.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-4.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-5.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-6.jpg",
+   "w": 414,
+   "h": 900
+  }
+ ],
+ "fetched": "2026-12-10"
+}

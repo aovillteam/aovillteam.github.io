@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aovillteam.github.io/sitemap.xml

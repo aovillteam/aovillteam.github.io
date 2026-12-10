@@ -1,0 +1,80 @@
+{
+ "slug": "jlpt-n3-drill",
+ "cat": "japanese",
+ "lang": "en",
+ "ios": {
+  "url": "https://apps.apple.com/us/app/id6842594277",
+  "title": "N3 Drill – JLPT N3 Practice",
+  "description": "Practise for the JLPT N3 with 206 original questions in the same formats as the real test. Works offline, no account needed.\n\nVOCABULARY & KANJI (112 questions)\nKanji reading, kanji writing, words in context, paraphrases and word usage.\n\nGRAMMAR (60 questions)\nGrammar forms and sentence building: tap the pieces into the right order.\n\nREADING (14 questions, 7 passages)\nShort and mid-length passages, a long passage and information retrieval.\n\nLISTENING (20 questions)\nRecorded dialogues with separate male, female and narrator voices, adjustable speed and a script after you answer.\n\n• Every question has an explanation in English.\n• Timed mock test with an estimated score on the 180-point scale and the per-section minimums.\n• \"Review mistakes\" collects the questions you got wrong.\n• Unseen and missed questions come first.\n• Works offline; your progress stays on your device.\n• Works on iPhone and iPad.\n\nFREE AND PREMIUM\nThe app is free with ads and includes 1 mock test per day. Premium is a one-time purchase that removes ads and unlocks unlimited mock tests.\n\nListening audio: VOICEVOX Nemo.\nAll questions are original practice material, not past exam questions. This app is not affiliated with the Japan Foundation or JEES.\n\nPrivacy Policy: https://aovillteam.github.io/jlpt_n3/privacy.html",
+  "genre": "Education",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ea/cc/52eacc80-c1b0-ad60-5c2f-bacab51fd481/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "shots": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/45/1f/c7451f61-c82f-2848-b237-4bfe5a66f719/iphone-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/53/6d/24536ddd-6f29-1963-c4a1-206e9c7824d8/iphone-kd.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/8f/73/318f735c-3974-8522-fcd9-c2bd1f85d67f/iphone-nb.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/62/d0/a662d09d-e138-772c-00cb-3840d161dacb/iphone-dk.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/5d/d5/be5dd5be-0b38-c1a8-26ca-1ca2d7ec607a/iphone-listen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/9b/ce/539bce7a-7196-2d90-7a7f-fe1fcffce5c6/iphone-result.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/55/05/d955056e-511a-16b3-86ac-c81bcefe1edc/iphone-bp.png/320x480bb.jpg"
+  ],
+  "rating": null,
+  "version": "1.0.1",
+  "updated": "2026-12-04T17:47:57Z",
+  "released": "2026-12-04T08:00:00Z",
+  "age": "4+",
+  "langs": [
+   "EN"
+  ],
+  "size": 13019136
+ },
+ "android": {
+  "url": "https://play.google.com/store/apps/details?id=com.aovill.language.jlptn3",
+  "title": "JLPT N3 Drill – N3 Practice",
+  "description": "Practise for the JLPT N3 with 206 original questions in the same formats as the real test — works offline, no account needed.\n\nVocabulary & kanji (112 questions) — kanji reading, kanji writing, words in context, paraphrases and word usage.\nGrammar (60 questions) — grammar forms and ★ sentence building: tap the pieces into the right order.\nReading (14 questions, 7 passages) — short and mid-length passages, a long passage and more.\nListening (20 questions) — recorded dialogues with separate male, female and narrator voices, adjustable speed and a script after you answer.\n\n• Every question has an explanation in English.\n• Timed mock test with an estimated score on the 180-point scale and the per-section minimums.\n• \"Review mistakes\" collects the questions you got wrong.\n• Unseen and missed questions come first.\n• Works offline; your progress stays on your device.\n• Free with ads. Premium (one-time purchase) removes ads and unlocks unlimited mock tests (free: 1 per day).\n\nListening audio: VOICEVOX Nemo.\n\nAll questions are original practice material, not past exam questions. This app is not affiliated with the Japan Foundation or JEES.",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZgPzj3Xwt8nXz5OUNaMm41_IfW4gARA1HtAq8OwstbiqmssvXj8Fx5fhubF6DjaSwDefR8nataJWkgVQXV5Q5yEQV-3g=s512",
+  "shots": [
+   "https://play-lh.googleusercontent.com/pcsb/AEecphbNz8aCBE4ez9k2qqTDC78jUi1mdXV-L_8nGK0ASgql0bwF-4O75ajlLW8Z58T0pSTG-dsQWqlhMFZRlONCS4AoN2ElSIU=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphY5z1uI07jWp1n3qS_QjZeB8CKneinhpQe_L7FC5CYPqGGi6P36DPv2HQz6vm1ikYF4CmO0mQf7UBsfGvTVp_LjrMwTxg=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphaL6T0usBHPc7z7s8qbHy1AW8dKdB1rOPGz1zzyu0OJH5DaoL_G5zSUOfK-g3e8ipdCTz1CAcanzuIciANv6K4hPwWGkWY=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZZC0KEeThfD1Vfm8B3wfaA8v-VWGNN2RCwH6jD9HpVdUQN3bodaMd_YQVQdcrLdQF_Xy-RP0YSKPTpStNE-6AhtGPi5qA=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphaII8oH3b-l7NLw2B3Ui8yyl423N5qs2vX_jnK5TzbkSzVfM2d5PLj8iha8ZkC2yDQwAGaMdAXK2XfoG7BlgZZk1rNO5pE=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphaL1fxwlqngLYDuEW-54u4YTbAJplSapOITbIe-6ZRGmi7RiPYjxoFmZPeLbfqYBW6AlfSgBKhiuvOpRQg3K7ltFURc0kve=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZvv_z0PDnuS6WwqT_EwbOETJNI-T9zwh1L6XCedIObx4GT9w6B11aVEKs5WS73MSdCJDgsL6NKxW6jr7fcLo8XCPppIVM=h1200"
+  ]
+ },
+ "name": "JLPT N3 Drill",
+ "privacy": "/jlpt_n3/privacy.html",
+ "shots": [
+  {
+   "file": "img/shot-1.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-2.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-3.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-4.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-5.jpg",
+   "w": 414,
+   "h": 900
+  },
+  {
+   "file": "img/shot-6.jpg",
+   "w": 414,
+   "h": 900
+  }
+ ],
+ "fetched": "2026-12-10"
+}

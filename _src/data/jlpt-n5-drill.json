@@ -1,0 +1,56 @@
+{
+ "slug": "jlpt-n5-drill",
+ "cat": "japanese",
+ "lang": "en",
+ "android": {
+  "url": "https://play.google.com/store/apps/details?id=com.aovill.language.jlptn5",
+  "title": "JLPT N5 Drill – N5 Practice",
+  "description": "Practise for the JLPT N5 with 182 original questions in the same formats as the real test — works offline, no account needed.\n\nVocabulary & kanji (92 questions) — kanji reading, kanji writing, words in context and paraphrases.\nGrammar (60 questions) — grammar forms and ★ sentence building: tap the pieces into the right order.\nReading (10 questions, 8 passages) — short and mid-length passages and information retrieval.\nListening (20 questions) — recorded dialogues with separate male, female and narrator voices, adjustable speed and a script after you answer.\n\n• Every question has an explanation in English.\n• Timed mock test with an estimated score on the 180-point scale and the section minimums.\n• \"Review mistakes\" collects the questions you got wrong.\n• Unseen and missed questions come first.\n• Works offline; your progress stays on your device.\n• Free with ads. Premium (one-time purchase) removes ads and unlocks unlimited mock tests (free: 1 per day).\n\nListening audio: VOICEVOX Nemo.\n\nAll questions are original practice material, not past exam questions. This app is not affiliated with the Japan Foundation or JEES.",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY_1seqEqfSbuGCA2VeY1N3I8NQMe8bwmytSrrLdPK1v2Ps3KK6N0qaS8VRhX9xks3LEizdWlR_A5YEXA3sOxJ1EcARZQiX=s512",
+  "shots": [
+   "https://play-lh.googleusercontent.com/pcsb/AEecphY4RtGlMsRAdelEr8uZi0oTRW6esaVDHiUEb1RcqzvxMQfMFV-JqR6lYvIwZkZTEQfkJWiWicMjxs02up-aOzS7FjloUkc=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphY8zWWJEWejcErWvd2wNVZQHBnaPgjZDir48mkG-64M7nMF7__JdwAhtTgJ7l8V21QQxeLj2kLOZ3JcdGgejGsnWCHmTRE=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZWhq33IkfHbGZseSlwYogWqkTPNqxH571S5Q2X1up4c2m6oldfYNwF6eRY1IEKVSkJ-dHDZT-3qjMqNfAqxSI8ybQN16Q=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphaUe0Msfg0xLr-C9jNvWO3H_UJcdjfNT0vkbFcPxQFecETrRci0B7g8RZadqyL82arJx20uXnDKEhzkBJ6WSR0r5mc6Pbwj=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphaG9oOXHBDCeezjLz-Yd7HXc6GuQ6lmRNXCo5SCeooLveLfMQVrfujNLJoQwEi4JEijdvSDAN3CjwdS3_cvyhJkUsE5qg=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphb-NP5miYgoOjJnX3zBlSesR2guPmPm-8_8Q35r5ij_xUbmVEOQof7i2bNz5reZ-3CDEt8GXmofvGhgP4Rh86MiOXGMB0E=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZ0YtJR2rAmbeMoe--afsrLbknNfomhVgamKYRlZWCFJPciepHSXc_64azW2Mb5Df5julquLTrq47SJdzKjd4q6u1RoNh0=h1200"
+  ]
+ },
+ "name": "JLPT N5 Drill",
+ "privacy": "/jlpt_n5/privacy.html",
+ "ios": null,
+ "shots": [
+  {
+   "file": "img/shot-1.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-2.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-3.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-4.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-5.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-6.jpg",
+   "w": 506,
+   "h": 900
+  }
+ ],
+ "fetched": "2026-12-10"
+}

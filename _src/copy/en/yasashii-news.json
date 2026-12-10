@@ -1,0 +1,61 @@
+{
+ "title": "Yasashii News: Easy Japanese – JLPT Reading Practice",
+ "description": "Read today's Japanese news at 5 levels from N5 to N1. Furigana, natural audio, long-press dictionary and JLPT-style questions to build reading skills.",
+ "card": "Read news at N5 to N1 levels and practice JLPT-style questions in Japanese.",
+ "tagline": "Turn today's news into reading practice at your own Japanese level",
+ "intro": "Yasashii News (やさしいニュース, Easy Japanese News) lets you read Japanese news articles rewritten at five levels, from N5 to N1 of the JLPT (Japanese-Language Proficiency Test). With furigana, audio and a long-press dictionary, you can look up any word you cannot read on the spot. Questions after each article let you review what you just read. The articles are in Japanese, and the app interface is in Japanese.",
+ "features": [
+  {
+   "h": "One article at 5 levels",
+   "p": "Switch levels anytime, from easy N5 sentences to newspaper-style N1 text."
+  },
+  {
+   "h": "Furigana and read-aloud audio",
+   "p": "Furigana can be hidden, and the sentence being read by the natural Japanese voice is highlighted."
+  },
+  {
+   "h": "Tap a sentence to play",
+   "p": "Replay from any sentence you like, and change the playback speed."
+  },
+  {
+   "h": "Long-press to look up words",
+   "p": "See the reading, romaji and meaning, look up conjugated forms, and save words to your own list."
+  },
+  {
+   "h": "Key vocabulary with pitch accent",
+   "p": "Key words for each article come with pitch accent, example sentences and audio."
+  },
+  {
+   "h": "JLPT-style practice questions",
+   "p": "Practice kanji, vocabulary, grammar, sentence ordering, reading and listening, with explanations."
+  }
+ ],
+ "audience": "For Japanese learners at N5 to N1 level who want to build reading skills with real Japanese news.",
+ "faq": [
+  {
+   "q": "Is it free?",
+   "a": "The free version is usable. Premium adds JLPT-style practice on every article and removes ads. The free version includes practice for the latest article."
+  },
+  {
+   "q": "What are the Premium pricing plans?",
+   "a": "You can choose monthly, yearly or a lifetime purchase."
+  },
+  {
+   "q": "Which devices does it work on?",
+   "a": "It is available on the App Store and Google Play."
+  },
+  {
+   "q": "Is the article content accurate?",
+   "a": "Articles are rewritten by AI from Japanese news sites and may contain errors. Each article has a link to the original."
+  }
+ ],
+ "keywords": [
+  "Japanese news for learners",
+  "easy Japanese news",
+  "JLPT reading practice app",
+  "Japanese news with furigana",
+  "N5 to N1 graded reading",
+  "Japanese learning app with audio",
+  "learn Japanese with news"
+ ]
+}

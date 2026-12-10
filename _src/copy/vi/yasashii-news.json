@@ -1,0 +1,61 @@
+{
+  "title": "やさしいニュース – Đọc tin tức tiếng Nhật N5 đến N1",
+  "description": "Đọc tin tức tiếng Nhật hằng ngày theo 5 cấp N5 đến N1, có furigana, giọng đọc tự nhiên, tra từ bằng cách nhấn giữ và bài tập kiểu JLPT.",
+  "card": "Đọc tin tức theo cấp N5 đến N1 và làm bài tập kiểu JLPT.",
+  "tagline": "Biến tin tức hôm nay thành bài luyện đọc tiếng Nhật đúng trình độ của bạn.",
+  "intro": "やさしいニュース (Yasashii News) là ứng dụng cho phép bạn đọc tin tức tiếng Nhật được viết lại thành 5 cấp từ N5 đến N1. Có furigana, giọng đọc và từ điển tra bằng cách nhấn giữ, nên gặp từ chưa biết bạn có thể tra ngay tại chỗ. Sau mỗi bài báo có câu hỏi để bạn ôn lại nội dung vừa đọc. Phù hợp với người Việt học tiếng Nhật và các gia đình đang sống tại Nhật.",
+  "features": [
+    {
+      "h": "Một bài báo, năm cấp độ",
+      "p": "Từ những câu đơn giản của N5 đến văn phong báo chí của N1, bạn có thể đổi cấp độ bất cứ lúc nào."
+    },
+    {
+      "h": "Furigana và đọc to",
+      "p": "Furigana của Kanji có thể ẩn đi, và câu đang được giọng đọc tiếng Nhật tự nhiên đọc sẽ được tô sáng."
+    },
+    {
+      "h": "Chạm vào câu để nghe",
+      "p": "Nghe lại từ bất kỳ câu nào bạn muốn và thay đổi được tốc độ phát."
+    },
+    {
+      "h": "Nhấn giữ để tra từ",
+      "p": "Hiện cách đọc, Romaji và nghĩa, tra được cả khi từ đã chia thể, và có thể lưu vào danh sách từ của riêng bạn."
+    },
+    {
+      "h": "Từ vựng quan trọng và trọng âm",
+      "p": "Từ vựng quan trọng của mỗi bài có kèm trọng âm, câu ví dụ và âm thanh."
+    },
+    {
+      "h": "Bài tập kiểu JLPT",
+      "p": "Luyện Kanji, từ vựng, ngữ pháp, xếp câu, đọc hiểu và nghe hiểu, có giải thích."
+    }
+  ],
+  "audience": "Người học tiếng Nhật ở trình độ N5 đến N1 muốn nâng cao khả năng đọc hiểu qua tin tức Nhật Bản.",
+  "faq": [
+    {
+      "q": "Ứng dụng có miễn phí không?",
+      "a": "Bạn dùng được bản miễn phí. Premium cho phép luyện tập kiểu JLPT ở mọi bài báo và xóa quảng cáo. Bản miễn phí có bài luyện tập của bài báo mới nhất."
+    },
+    {
+      "q": "Các gói Premium như thế nào?",
+      "a": "Bạn chọn gói tháng, gói năm hoặc mua một lần trọn đời."
+    },
+    {
+      "q": "Ứng dụng có trên nền tảng nào?",
+      "a": "Ứng dụng có trên App Store và Google Play."
+    },
+    {
+      "q": "Nội dung bài báo có chính xác không?",
+      "a": "Bài báo được AI viết lại từ các trang tin tức Nhật Bản nên có thể có sai sót. Mỗi bài đều có liên kết đến bài gốc."
+    }
+  ],
+  "keywords": [
+    "đọc tin tức tiếng Nhật",
+    "học tiếng Nhật qua tin tức",
+    "luyện đọc hiểu JLPT",
+    "tiếng Nhật có furigana",
+    "tin tức tiếng Nhật N5 N1",
+    "app học tiếng Nhật có giọng đọc",
+    "Easy Japanese"
+  ]
+}

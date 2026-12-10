@@ -1,0 +1,56 @@
+{
+ "slug": "jlpt-n4-drill",
+ "cat": "japanese",
+ "lang": "en",
+ "android": {
+  "url": "https://play.google.com/store/apps/details?id=com.aovill.language.jlptn4",
+  "title": "JLPT N4 Drill – N4 Practice",
+  "description": "Practise for the JLPT N4 with 201 original questions in the same formats as the real test — works offline, no account needed.\n\nVocabulary & kanji (107 questions) — kanji reading, kanji writing, words in context, paraphrases and word usage.\nGrammar (60 questions) — grammar forms and ★ sentence building: tap the pieces into the right order.\nReading (14 questions, 8 passages) — short and mid-length passages and information retrieval.\nListening (20 questions) — recorded dialogues with separate male, female and narrator voices, adjustable speed and a script after you answer.\n\n• Every question has an explanation in English.\n• Timed mock test with an estimated score on the 180-point scale and the section minimums.\n• \"Review mistakes\" collects the questions you got wrong.\n• Unseen and missed questions come first.\n• Works offline; your progress stays on your device.\n• Free with ads. Premium (one-time purchase) removes ads and unlocks unlimited mock tests (free: 1 per day).\n\nListening audio: VOICEVOX Nemo.\n\nAll questions are original practice material, not past exam questions. This app is not affiliated with the Japan Foundation or JEES.",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY2BS0sAQ51q51ZYhIpgNhbQqKZFPIJ9a8XF3tkqt5kJRRmPqU-BaJUV4lvfS3tbV6mjPENNw1Pn5SqpOSuIIbjucPNPpKa=s512",
+  "shots": [
+   "https://play-lh.googleusercontent.com/pcsb/AEecpha7Zkhl8yfTLcu59FAoteiThnCQkJOIRSf8mNYmrnjV7dJjgk1F6wQ4Qgw9UFrOlzEYwpETWQPcIqVRNX0hBui35Ke9zJo=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphbBBFs5exUk2VUS5T-nBrDNCNCyqdXFjl4_bg6Yw5NgJ-XE_TQKlFaHmAcRsF8Cl4dm_6JHZYejUSPbZVdvuf6HqVhKVzQ=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZ5XAapMZNsoK2OCKVElJT10FlfHlyupHFMRn5sn5Gy9dOyVOqr_II7aBj7JyuT7zXDRiu-duvMRJ3Kgs_6vKUem2gTM7Y=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphaJyhQSQDkw6uwFdU6aM56-MzqhJpol4YnuSc1DALH0H2bjQ_aW54SgODh_1ZpJRC9XRXZruq2C7OgR5zoEeNswkTEk4oo=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphbWZlYKQe-TMUMGI-1FZmtNX0TOlPf17ockB31FxlpK1ZRVVqeNeuwDsbxL3ybZy61FA8vQHA6r2Cz00ImmMWJFQTxgbw=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZzCKigzpWqy9UFJcszs6KccIynts4RimE5H90itFdSiJpcnLB9Vw9Ov1-tx9B_PXahIhxEa1TUcKh3t2WV1IZbsMzJ4hI=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZg5n_WhcMYFUB2DwY099sE6ngyto-advw_2nezX3fV9wRRZDvVxNKNwaXrRtAIEorm8O4PaO2DFfGaUMzk1sxzZKW8S6M=h1200"
+  ]
+ },
+ "name": "JLPT N4 Drill",
+ "privacy": "/jlpt_n4/privacy.html",
+ "ios": null,
+ "shots": [
+  {
+   "file": "img/shot-1.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-2.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-3.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-4.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-5.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-6.jpg",
+   "w": 506,
+   "h": 900
+  }
+ ],
+ "fetched": "2026-12-10"
+}

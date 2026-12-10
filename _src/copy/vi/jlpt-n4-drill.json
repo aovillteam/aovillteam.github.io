@@ -1,0 +1,65 @@
+{
+  "title": "JLPT N4 Drill – Luyện thi JLPT N4 và thi thử",
+  "description": "Chuẩn bị cho JLPT N4 với 201 câu hỏi theo dạng đề thi, hội thoại nghe hiểu, giải thích tiếng Anh và đề thi thử có tính giờ. Miễn phí trên Android.",
+  "card": "201 câu JLPT N4 có bài nghe, chế độ ôn tập và đề thi thử.",
+  "tagline": "Luyện thi JLPT N4 sơ cấp, có giải thích bằng tiếng Anh.",
+  "intro": "JLPT N4 Drill giúp bạn vượt qua phần kiến thức cơ bản với các câu hỏi mô phỏng từng phần của đề N4. Mọi đáp án đều có giải thích bằng tiếng Anh, và chế độ ôn tập sẽ đưa lại những câu bạn đã làm sai. Bài thi thử có tính giờ cho biết bạn đã sẵn sàng đến đâu.",
+  "features": [
+    {
+      "h": "201 câu hỏi N4 tự biên soạn",
+      "p": "Luyện tập với 201 câu hỏi tự biên soạn, có dạng giống đề JLPT N4 thật."
+    },
+    {
+      "h": "Từ vựng và Kanji",
+      "p": "Luyện 107 câu về cách đọc Kanji, cách viết Kanji, từ vựng theo ngữ cảnh, diễn đạt tương đương và cách dùng từ."
+    },
+    {
+      "h": "Ngữ pháp và xếp câu",
+      "p": "Làm 60 câu ngữ pháp, gồm dạng xếp câu có ô dấu sao (★), nơi bạn chạm để sắp các mảnh vào đúng thứ tự."
+    },
+    {
+      "h": "Đọc hiểu",
+      "p": "Làm 14 câu hỏi qua 8 đoạn văn, gồm văn bản ngắn và vừa và tìm kiếm thông tin."
+    },
+    {
+      "h": "Nghe hiểu có giọng đọc và lời thoại",
+      "p": "Các đoạn hội thoại được thu âm với giọng nam, giọng nữ và người dẫn riêng, có thể chỉnh tốc độ và hiện lời thoại sau khi bạn trả lời."
+    },
+    {
+      "h": "Thi thử có tính giờ",
+      "p": "Làm bài thi thử có bấm giờ, nhận điểm ước tính trên thang 180 điểm và xem mức điểm tối thiểu của từng phần."
+    },
+    {
+      "h": "Ôn lại câu sai trước",
+      "p": "Chế độ ôn tập gom các câu bạn làm sai, ưu tiên những câu chưa gặp hoặc đã trả lời sai."
+    }
+  ],
+  "audience": "Người học tiếng Nhật trình độ sơ cấp đang ôn thi JLPT N4, cần tài liệu luyện tập bài bản, tự biên soạn.",
+  "faq": [
+    {
+      "q": "Ứng dụng N4 Drill có miễn phí không?",
+      "a": "Ứng dụng miễn phí có quảng cáo và có 1 bài thi thử mỗi ngày. Mua Premium một lần để xóa quảng cáo và mở khóa không giới hạn bài thi thử."
+    },
+    {
+      "q": "Ứng dụng có trên nền tảng nào?",
+      "a": "Có trên Android (Google Play)."
+    },
+    {
+      "q": "Ứng dụng có hoạt động offline không?",
+      "a": "Có. Ứng dụng dùng được offline, không cần tài khoản và tiến trình học được lưu ngay trên thiết bị của bạn."
+    },
+    {
+      "q": "Đây có phải đề thi thật các năm trước không?",
+      "a": "Không. Toàn bộ câu hỏi là tài liệu luyện tập do chúng tôi tự biên soạn, và ứng dụng không liên kết với Japan Foundation hay JEES."
+    }
+  ],
+  "keywords": [
+    "luyện thi JLPT N4",
+    "đề thi thử JLPT N4",
+    "từ vựng Kanji N4",
+    "ngữ pháp N4",
+    "nghe hiểu N4",
+    "app học tiếng Nhật N4 Android",
+    "học tiếng Nhật sơ cấp"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "slug": "tiny-tanks",
+ "cat": "games",
+ "lang": "en",
+ "android": {
+  "url": "https://play.google.com/store/apps/details?id=com.aovill.game.tinytanks",
+  "title": "Tiny Tanks: Protect the Egg",
+  "description": "Tiny Tanks is a friendly tank battle game for all ages.\n\nYour golden egg sits behind its walls, and enemy tanks are rolling in. Drive your little tank through flower gardens, rivers, jungles, frozen lakes and cities, blast through brick walls, stop the enemies and keep the egg in one piece!\n\nHOW TO PLAY\n- Steer with the on-screen stick and tap FIRE to shoot.\n- Grab power-ups: stronger shots, bombs, shields, time freeze, steel walls for your egg and extra lives.\n- Stop every enemy tank to clear the level.\n\nFEATURES\n- 12 levels, from a calm flower garden to the Big Battle\n- 2-player mode: play together with a friend on the same phone or tablet\n- Map builder: design your own battlefield, then play it\n- Rankings for the best scores on your device\n- Cheerful music and sound effects, with vibration when you shoot or get hit\n- English, Vietnamese and Japanese\n- Works offline. No accounts.\n\nPREMIUM\nThe first 4 levels are free, and you can try level 5 and 2-player mode 3 times each. The free version shows occasional ads. A one-time Premium purchase unlocks every level, 2-player mode and the map builder, and removes all ads. Purchases are behind a parent check.\n\nQuestions? Email aovillteam@gmail.com",
+  "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbWI2TxRAI-LW5IdtQQ6sgkyNH3AIQmKpGvxfI9lbOdk8rZACR-G5IzdiyQeUmYn3H-BcAUtZYeYwP0C3Y_JNzac6ihlKxC=s512",
+  "shots": [
+   "https://play-lh.googleusercontent.com/pcsb/AEecphboA8QPf5Q_qzFIdysu21vjTMWum8P_5sWFVNySvkSmIYrZ71uCoOyoqIXiqRGi_eGGTurJAQdFwE9WElOUmPzmaojF_g=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphavMJdfbEYSO-1aUJaLmP6uYElRkCfq9RdOZ9Fip-sxBFvUWlEg4aMQCZTcnm_Ics6hGi-LyopBBwwfOmeATCBUPJqyh0w=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphZtDXy1XNrzj0jPCNo2qBbV1VJk-N5LJx3rLNYARjf2wFN3D_x3bEsNcD4yQUS0ESlOvIO5oANE_arI2q_abL5KAfP74GZs=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecpha9NVaM3F8q6DcuRtv8zNrhox8RyDkm0p-jcNRkCwkNPsaRjcNCZia3SboMjyHsEFt_oT17gBc0LajsktEGu_9lsc7JpD3J=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecpha6QlsfqDjeYho9uraxWhlLxYdzNHcV8Ei6qtZByXtEC_gLBW3OlIKqt0Ycb8nccVM8GDmGv4LMxHpggWXdpkwvTdxE1-Rz=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphYDVNw5dE5aDshOyScI88rPbYuiGDjBZ9no4PNQELc0VCMGjMmnOm9l33gzxmRHfzAOu5LfmlQKAS5IfbUvG3o3eiK8bWoI=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphboXydMAcNSapvfSCacHZn06pFAEWvnsGl7Mzu8utizJVpGMngiPtnRcYvOrtRIL6mj2T39S_SsvLopZzKTXqn6lpeS7Q=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphYDVNw5dE5aDshOyScI88rPbYuiGDjBZ9no4PNQELc0VCMGjMmnOm9l33gzxmRHfzAOu5LfmlQKAS5IfbUvG3o3eiK8bWoI=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecphboXydMAcNSapvfSCacHZn06pFAEWvnsGl7Mzu8utizJVpGMngiPtnRcYvOrtRIL6mj2T39S_SsvLopZzKTXqn6lpeS7Q=h1200",
+   "https://play-lh.googleusercontent.com/pcsb/AEecpha6QlsfqDjeYho9uraxWhlLxYdzNHcV8Ei6qtZByXtEC_gLBW3OlIKqt0Ycb8nccVM8GDmGv4LMxHpggWXdpkwvTdxE1-Rz=h1200"
+  ]
+ },
+ "ios": null,
+ "name": "Tiny Tanks: Protect the Egg",
+ "privacy": "/tinytanks/privacy.html",
+ "shots": [
+  {
+   "file": "img/shot-1.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-2.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-3.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-4.jpg",
+   "w": 506,
+   "h": 900
+  },
+  {
+   "file": "img/shot-5.jpg",
+   "w": 900,
+   "h": 562
+  },
+  {
+   "file": "img/shot-6.jpg",
+   "w": 900,
+   "h": 562
+  }
+ ],
+ "fetched": "2026-12-10"
+}

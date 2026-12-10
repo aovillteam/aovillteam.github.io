@@ -1,0 +1,65 @@
+{
+  "title": "都道府県トレイン – App học 47 tỉnh Nhật cho bé",
+  "description": "Lên tàu đi qua 47 tỉnh thành từ Hokkaido đến Okinawa, học địa lý Nhật Bản cho học sinh tiểu học. Có furigana, đọc to, không quảng cáo, dùng offline.",
+  "card": "Đi tàu qua 47 tỉnh thành để học bản đồ Nhật Bản, dành cho học sinh tiểu học.",
+  "tagline": "Từ Hokkaido đến Okinawa, chinh phục 47 ga để học đất nước Nhật.",
+  "intro": "都道府県トレイン (Todofuken Train) là ứng dụng học xã hội và địa lý dành cho học sinh tiểu học, đi tàu qua 47 tỉnh thành từ bắc xuống nam. Nội dung bám theo môn Xã hội lớp 5 (lãnh thổ, khí hậu, nông nghiệp, thủy sản, công nghiệp), bé vượt qua từng ga để học. Có furigana và đọc to nên các bé học tại nhà rất yên tâm. Nội dung ứng dụng bằng tiếng Nhật, phù hợp với các gia đình người Việt đang sống tại Nhật.",
+  "features": [
+    {
+      "h": "Học các tỉnh qua 47 ga",
+      "p": "Giới thiệu bằng minh họa về vị trí, địa hình và khí hậu, nông nghiệp, thủy sản, đặc sản, công nghiệp, nghề thủ công truyền thống và du lịch."
+    },
+    {
+      "h": "So sánh với ảnh thật",
+      "p": "Với \"Xem ảnh thật\", bé có thể so tranh minh họa với phong cảnh thực tế."
+    },
+    {
+      "h": "Furigana và đọc to",
+      "p": "Toàn bộ văn bản đều có furigana và giọng đọc."
+    },
+    {
+      "h": "5 câu đố mỗi ga",
+      "p": "Có cả câu hỏi về tỉnh lỵ, giúp bé kiểm tra ngay điều vừa học."
+    },
+    {
+      "h": "Ôn bài bằng trò chơi",
+      "p": "Có câu đố trộn đoán qua ảnh hoặc bản đồ, xếp thứ tự từ phía bắc, và ghép cặp đặc sản với tỉnh."
+    },
+    {
+      "h": "Bản đồ Nhật Bản của riêng bé",
+      "p": "Tỉnh nào hoàn thành sẽ được tô màu, và bé còn sưu tầm được sổ sticker."
+    },
+    {
+      "h": "Cài đặt cho phụ huynh",
+      "p": "Dùng mã PIN để đặt thời gian sử dụng, mục tiêu mỗi ngày và thông báo, và tiến độ được lưu riêng cho từng người."
+    }
+  ],
+  "audience": "Học sinh tiểu học muốn nhớ các tỉnh thành và địa lý Nhật Bản, đặc biệt là các bé đang học Xã hội lớp 5.",
+  "faq": [
+    {
+      "q": "Ứng dụng có miễn phí không?",
+      "a": "Ứng dụng miễn phí. Mục \"Ủng hộ\" trong màn hình dành cho phụ huynh là khoản đóng góp tùy chọn, và việc mua không mở thêm tính năng nào."
+    },
+    {
+      "q": "Ứng dụng có quảng cáo hay thu thập dữ liệu không?",
+      "a": "Không quảng cáo và không thu thập dữ liệu."
+    },
+    {
+      "q": "Không có internet có dùng được không?",
+      "a": "Có, ứng dụng hoạt động offline."
+    },
+    {
+      "q": "Ứng dụng có trên nền tảng nào?",
+      "a": "Hiện ứng dụng có trên App Store, với độ tuổi 4+."
+    }
+  ],
+  "keywords": [
+    "app học 47 tỉnh Nhật Bản",
+    "học bản đồ Nhật Bản cho bé",
+    "app địa lý Nhật Bản",
+    "học tiếng Nhật cho trẻ em",
+    "app cho gia đình người Việt ở Nhật",
+    "xã hội lớp 5 Nhật Bản",
+    "都道府県トレイン"
+  ]
+}
