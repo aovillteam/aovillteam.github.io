@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "apps": [
+  {
+   "id": "jlpt_n5",
+   "name": "JLPT N5 Drill",
+   "tagline": "N5 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovillteam.github.io/jlpt_n5/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/jlpt_n5/get/icon.png",
+   "levels": [
+    "N5"
+   ]
+  },
+  {
+   "id": "jlpt_n4",
+   "name": "JLPT N4 Drill",
+   "tagline": "N4 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovillteam.github.io/jlpt_n4/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/jlpt_n4/get/icon.png",
+   "levels": [
+    "N4"
+   ]
+  },
+  {
+   "id": "jlpt_n3",
+   "name": "JLPT N3 Drill",
+   "tagline": "N3 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovillteam.github.io/jlpt_n3/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/jlpt_n3/get/icon.png",
+   "levels": [
+    "N3"
+   ]
+  },
+  {
+   "id": "jlpt_n2",
+   "name": "JLPT N2 Drill",
+   "tagline": "N2 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovillteam.github.io/jlpt_n2/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/jlpt_n2/get/icon.png",
+   "levels": [
+    "N2"
+   ]
+  },
+  {
+   "id": "jlpt_n1",
+   "name": "JLPT N1 Drill",
+   "tagline": "N1 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovillteam.github.io/jlpt_n1/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/jlpt_n1/get/icon.png",
+   "levels": [
+    "N1"
+   ]
+  },
+  {
+   "id": "folktales",
+   "name": "Japanese Folktales & Furigana",
+   "tagline": "Classic Japanese folktales with furigana, pictures and narration.",
+   "url": "https://aovillteam.github.io/folktales/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/folktales/get/icon.png",
+   "levels": [
+    "N5",
+    "N4"
+   ]
+  },
+  {
+   "id": "easy_news",
+   "name": "Easy Japanese News N5–N1",
+   "tagline": "Daily news rewritten for every JLPT level, with furigana and audio.",
+   "url": "https://aovillteam.github.io/easy_news/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/easy_news/get/icon.png",
+   "levels": []
+  },
+  {
+   "id": "news_reader",
+   "name": "Japanese News Reader: Furigana",
+   "tagline": "Read real Japanese news with furigana and tap-to-translate.",
+   "url": "https://aovillteam.github.io/news_reader/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/news_reader/get/icon.png",
+   "levels": [
+    "N3",
+    "N2",
+    "N1"
+   ]
+  },
+  {
+   "id": "nippontabi",
+   "name": "Tabi Quest: Japan",
+   "tagline": "Travel Japan’s 47 prefectures with Mochi the puppy.",
+   "url": "https://aovillteam.github.io/nippontabi/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/nippontabi/get/icon.png",
+   "levels": []
+  }
+ ]
+}
