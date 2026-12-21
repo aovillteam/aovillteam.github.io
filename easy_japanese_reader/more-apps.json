@@ -2,13 +2,21 @@
  "version": 1,
  "apps": [
   {
+   "id": "easy_news",
+   "name": "Easy Japanese News N5–N1",
+   "tagline": "The same news at your JLPT level, N5 to N1, with furigana, audio and quizzes.",
+   "url": "https://aovillteam.github.io/easy_news/get/?src=ejr",
+   "icon": "https://aovillteam.github.io/easy_news/get/icon.png",
+   "levels": []
+  },
+  {
    "id": "jlpt_n5",
    "name": "JLPT N5 Drill",
    "tagline": "N5 vocabulary, grammar, reading and listening, with mock tests.",
    "url": "https://aovillteam.github.io/jlpt_n5/get/?src=ejr",
    "icon": "https://aovillteam.github.io/jlpt_n5/get/icon.png",
    "levels": [
-    "N5"
+    "-"
    ]
   },
   {
@@ -18,7 +26,7 @@
    "url": "https://aovillteam.github.io/jlpt_n4/get/?src=ejr",
    "icon": "https://aovillteam.github.io/jlpt_n4/get/icon.png",
    "levels": [
-    "N4"
+    "-"
    ]
   },
   {
@@ -28,7 +36,7 @@
    "url": "https://aovillteam.github.io/jlpt_n3/get/?src=ejr",
    "icon": "https://aovillteam.github.io/jlpt_n3/get/icon.png",
    "levels": [
-    "N3"
+    "-"
    ]
   },
   {
@@ -38,7 +46,7 @@
    "url": "https://aovillteam.github.io/jlpt_n2/get/?src=ejr",
    "icon": "https://aovillteam.github.io/jlpt_n2/get/icon.png",
    "levels": [
-    "N2"
+    "-"
    ]
   },
   {
@@ -48,7 +56,7 @@
    "url": "https://aovillteam.github.io/jlpt_n1/get/?src=ejr",
    "icon": "https://aovillteam.github.io/jlpt_n1/get/icon.png",
    "levels": [
-    "N1"
+    "-"
    ]
   },
   {
@@ -58,17 +66,8 @@
    "url": "https://aovillteam.github.io/folktales/get/?src=ejr",
    "icon": "https://aovillteam.github.io/folktales/get/icon.png",
    "levels": [
-    "N5",
-    "N4"
+    "-"
    ]
-  },
-  {
-   "id": "easy_news",
-   "name": "Easy Japanese News N5–N1",
-   "tagline": "Daily news rewritten for every JLPT level, with furigana and audio.",
-   "url": "https://aovillteam.github.io/easy_news/get/?src=ejr",
-   "icon": "https://aovillteam.github.io/easy_news/get/icon.png",
-   "levels": []
   },
   {
    "id": "news_reader",
@@ -77,9 +76,7 @@
    "url": "https://aovillteam.github.io/news_reader/get/?src=ejr",
    "icon": "https://aovillteam.github.io/news_reader/get/icon.png",
    "levels": [
-    "N3",
-    "N2",
-    "N1"
+    "-"
    ]
   },
   {
@@ -88,7 +85,10 @@
    "tagline": "Travel Japan’s 47 prefectures with Mochi the puppy.",
    "url": "https://aovillteam.github.io/nippontabi/get/?src=ejr",
    "icon": "https://aovillteam.github.io/nippontabi/get/icon.png",
-   "levels": []
+   "levels": [
+    "-"
+   ]
   }
- ]
+ ],
+ "note": "House-ad card shows only apps whose levels match the reader or are empty; others carry \"-\" so the card always shows Easy News (decided 2026-12-22)."
 }
