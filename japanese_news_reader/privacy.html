@@ -34,17 +34,16 @@
 <p>If you turn on the daily reminder, the app schedules a notification on your device. No information is sent anywhere to do this.</p>
 <p>If you turn on <b>New article alerts</b>, the app receives them through Firebase Cloud Messaging (Google); on iPhone and iPad they are delivered through the Apple Push Notification service. To get alerts only in the daytime, the app joins a group named after your time zone offset (for example UTC+9). Firebase gives your device a messaging token for this; we never see it, and alerts are the same for everyone in that time zone: they are not based on anything you do in the app. You can turn alerts off in Settings at any time.</p>
 
-<h2>4. Advertising (Android only)</h2>
-<p><b>The iPhone and iPad app shows no ads</b> and does not track you across other companies' apps and websites. The rest of this section applies to the Android app only.</p>
-<p>The free Android version shows ads served by Google AdMob. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may collect and send to Google:</p>
+<h2>4. Advertising (Google AdMob)</h2>
+<p>The free version shows ads served by Google AdMob. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK may collect and send to Google:</p>
 <ul>
-  <li>Device identifiers, such as the advertising ID and app set ID</li>
+  <li>Device identifiers, such as the advertising ID and app set ID on Android. On iPhone and iPad, the app does not ask for permission to track you, so Apple's advertising identifier (IDFA) is not available to ads</li>
   <li>IP address, which may be used to estimate your general location</li>
   <li>Interactions with ads and the app, such as app launches and ad views or taps</li>
   <li>Diagnostic and performance information</li>
 </ul>
 <p>Google processes this information under its own policies: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
-<p>Where the law requires it (for example in the EEA, the UK and Switzerland), the app asks for your consent before showing personalized ads, using Google's consent form. You can change your choice at any time in <em>Settings → Privacy choices</em> in the app. You can also reset or delete your advertising ID, or opt out of personalized ads, in your device settings.</p>
+<p>Where the law requires it (for example in the EEA, the UK and Switzerland), the app asks for your consent before showing personalized ads, using Google's consent form. You can change your choice at any time in <em>Settings → Privacy choices</em> in the app. On Android, you can also reset or delete your advertising ID, or opt out of personalized ads, in your device settings.</p>
 
 <h2>5. Subscriptions</h2>
 <p>The optional Premium subscription is sold through Google Play on Android and through the App Store on iPhone and iPad. Payment is handled entirely by Google or Apple; we do not receive your payment card or billing details. The app only checks with the store whether a subscription is active. You can manage or cancel your subscription in your Google Play account settings, or in your Apple account under Subscriptions.</p>
@@ -65,7 +64,7 @@
 <p>The app is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
 
 <h2>9. Data sharing and selling</h2>
-<p>We do not sell your personal information. Apart from the services described on this page (article downloads and alerts, advertising on Android, purchases, and analytics and crash reports), the app does not share any information with third parties.</p>
+<p>We do not sell your personal information. Apart from the services described on this page (article downloads and alerts, advertising, purchases, and analytics and crash reports), the app does not share any information with third parties.</p>
 
 <h2>10. Security</h2>
 <p>Information the app sends over the internet is encrypted in transit.</p>
