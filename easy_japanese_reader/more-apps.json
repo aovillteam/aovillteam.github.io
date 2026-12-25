@@ -13,50 +13,50 @@
    "id": "jlpt_n5",
    "name": "JLPT N5 Drill",
    "tagline": "N5 vocabulary, grammar, reading and listening, with mock tests.",
-   "url": "https://aovillteam.github.io/jlpt_n5/get/?src=ejr",
-   "icon": "https://aovillteam.github.io/jlpt_n5/get/icon.png",
+   "url": "https://aovill.com/jlpt_n5/get/?src=ejr",
+   "icon": "https://aovill.com/jlpt_n5/get/icon.png",
    "levels": [
-    "-"
+    "N5"
    ]
   },
   {
    "id": "jlpt_n4",
    "name": "JLPT N4 Drill",
    "tagline": "N4 vocabulary, grammar, reading and listening, with mock tests.",
-   "url": "https://aovillteam.github.io/jlpt_n4/get/?src=ejr",
-   "icon": "https://aovillteam.github.io/jlpt_n4/get/icon.png",
+   "url": "https://aovill.com/jlpt_n4/get/?src=ejr",
+   "icon": "https://aovill.com/jlpt_n4/get/icon.png",
    "levels": [
-    "-"
+    "N4"
    ]
   },
   {
    "id": "jlpt_n3",
    "name": "JLPT N3 Drill",
    "tagline": "N3 vocabulary, grammar, reading and listening, with mock tests.",
-   "url": "https://aovillteam.github.io/jlpt_n3/get/?src=ejr",
-   "icon": "https://aovillteam.github.io/jlpt_n3/get/icon.png",
+   "url": "https://aovill.com/jlpt_n3/get/?src=ejr",
+   "icon": "https://aovill.com/jlpt_n3/get/icon.png",
    "levels": [
-    "-"
+    "N3"
    ]
   },
   {
    "id": "jlpt_n2",
    "name": "JLPT N2 Drill",
    "tagline": "N2 vocabulary, grammar, reading and listening, with mock tests.",
-   "url": "https://aovillteam.github.io/jlpt_n2/get/?src=ejr",
-   "icon": "https://aovillteam.github.io/jlpt_n2/get/icon.png",
+   "url": "https://aovill.com/jlpt_n2/get/?src=ejr",
+   "icon": "https://aovill.com/jlpt_n2/get/icon.png",
    "levels": [
-    "-"
+    "N2"
    ]
   },
   {
    "id": "jlpt_n1",
    "name": "JLPT N1 Drill",
    "tagline": "N1 vocabulary, grammar, reading and listening, with mock tests.",
-   "url": "https://aovillteam.github.io/jlpt_n1/get/?src=ejr",
-   "icon": "https://aovillteam.github.io/jlpt_n1/get/icon.png",
+   "url": "https://aovill.com/jlpt_n1/get/?src=ejr",
+   "icon": "https://aovill.com/jlpt_n1/get/icon.png",
    "levels": [
-    "-"
+    "N1"
    ]
   },
   {
@@ -90,5 +90,5 @@
    ]
   }
  ],
- "note": "House-ad card shows only apps whose levels match the reader or are empty; others carry \"-\" so the card always shows Easy News (decided 2026-12-22)."
+ "note": "House-ad card alternates between the JLPT Drill for the reader's level and Easy News, one per launch (decided 2026-12-25). Apps marked - show only in Settings > More apps."
 }
