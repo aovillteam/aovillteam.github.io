@@ -1,5 +1,5 @@
 {
- "adTest": "ab",
+ "adTest": "infeed",
  "note": "Easy Japanese Reader ad-layout A/B (2026-12-22): ab = 50/50 per device, banner = everyone bottom banner, infeed = everyone in-feed ads. infeedEvery = news items between in-feed ads (3-20).",
  "infeedEvery": 5
 }
