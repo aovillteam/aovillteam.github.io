@@ -1,0 +1,94 @@
+{
+ "version": 1,
+ "apps": [
+  {
+   "id": "easy_news",
+   "name": "Easy Japanese News N5–N1",
+   "tagline": "The same news at your JLPT level, N5 to N1, with furigana, audio and quizzes.",
+   "url": "https://aovill.com/easy_news/get/?src=jnr",
+   "icon": "https://aovill.com/easy_news/get/icon.png",
+   "levels": []
+  },
+  {
+   "id": "jlpt_n5",
+   "name": "JLPT N5 Drill",
+   "tagline": "N5 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovill.com/jlpt_n5/get/?src=jnr",
+   "icon": "https://aovill.com/jlpt_n5/get/icon.png",
+   "levels": [
+    "N5"
+   ]
+  },
+  {
+   "id": "jlpt_n4",
+   "name": "JLPT N4 Drill",
+   "tagline": "N4 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovill.com/jlpt_n4/get/?src=jnr",
+   "icon": "https://aovill.com/jlpt_n4/get/icon.png",
+   "levels": [
+    "N4"
+   ]
+  },
+  {
+   "id": "jlpt_n3",
+   "name": "JLPT N3 Drill",
+   "tagline": "N3 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovill.com/jlpt_n3/get/?src=jnr",
+   "icon": "https://aovill.com/jlpt_n3/get/icon.png",
+   "levels": [
+    "N3"
+   ]
+  },
+  {
+   "id": "jlpt_n2",
+   "name": "JLPT N2 Drill",
+   "tagline": "N2 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovill.com/jlpt_n2/get/?src=jnr",
+   "icon": "https://aovill.com/jlpt_n2/get/icon.png",
+   "levels": [
+    "N2"
+   ]
+  },
+  {
+   "id": "jlpt_n1",
+   "name": "JLPT N1 Drill",
+   "tagline": "N1 vocabulary, grammar, reading and listening, with mock tests.",
+   "url": "https://aovill.com/jlpt_n1/get/?src=jnr",
+   "icon": "https://aovill.com/jlpt_n1/get/icon.png",
+   "levels": [
+    "N1"
+   ]
+  },
+  {
+   "id": "folktales",
+   "name": "Japanese Folktales & Furigana",
+   "tagline": "Classic Japanese folktales with furigana, pictures and narration.",
+   "url": "https://aovill.com/folktales/get/?src=jnr",
+   "icon": "https://aovill.com/folktales/get/icon.png",
+   "levels": [
+    "-"
+   ]
+  },
+  {
+   "id": "easy_reader",
+   "name": "Easy Japanese Reader",
+   "tagline": "Easy Japanese news with furigana, audio and a tap dictionary.",
+   "url": "https://aovill.com/easy_reader/get/?src=jnr",
+   "icon": "https://aovill.com/easy_reader/get/icon.png",
+   "levels": [
+    "-"
+   ]
+  },
+  {
+   "id": "nippontabi",
+   "name": "Tabi Quest: Japan",
+   "tagline": "Travel Japan’s 47 prefectures with Mochi the puppy.",
+   "url": "https://aovill.com/nippontabi/get/?src=jnr",
+   "icon": "https://aovill.com/nippontabi/get/icon.png",
+   "levels": [
+    "-"
+   ]
+  }
+ ],
+ "note": "Home-screen card alternates between the JLPT Drill for the reader's level and Easy News, one per launch. Apps marked - show only in Settings > More apps."
+}
